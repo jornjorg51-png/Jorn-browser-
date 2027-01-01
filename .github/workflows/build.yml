@@ -33,10 +33,11 @@ jobs:
       - name: Generate Android v2 structure
         run: flutter create . --platforms android --project-name john_browser --org com.johnbrowser
 
-      - name: Update Android compileSdk to 36
+      - name: Update Android compileSdk to 36 and Kotlin to 2.1.0
         run: |
           sed -i 's/compileSdk = flutter.compileSdkVersion/compileSdk = 36/g' android/app/build.gradle
           sed -i 's/targetSdk = flutter.targetSdkVersion/targetSdk = 36/g' android/app/build.gradle
+          sed -i -E 's/(id "org\.jetbrains\.kotlin\.android" version ")[^"]+(")/\12.1.0\2/g' android/settings.gradle
 
       - name: Build Release APK (arm64 only - Fast)
         run: flutter build apk --release --target-platform android-arm64
