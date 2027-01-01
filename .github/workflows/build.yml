@@ -30,6 +30,9 @@ jobs:
       - name: Get dependencies
         run: flutter pub get
 
+      - name: Generate Android v2 structure
+        run: flutter create . --platforms android --project-name john_browser --org com.johnbrowser
+
       - name: Build Release APK (arm64 only - Fast)
         run: flutter build apk --release --target-platform android-arm64
 
