@@ -39,6 +39,7 @@ jobs:
           sed -i 's/targetSdk = flutter.targetSdkVersion/targetSdk = 36/g' android/app/build.gradle
           sed -i -E 's/(id "org\.jetbrains\.kotlin\.android" version ")[^"]+(")/\12.1.0\2/g' android/settings.gradle
           sed -i -E 's/(id "com\.android\.application" version ")[^"]+(")/\18.3.2\2/g' android/settings.gradle
+          sed -i 's/gradle-7\.6\.3-all\.zip/gradle-8.4-all.zip/g' android/gradle/wrapper/gradle-wrapper.properties
           
       - name: Build Release APK (arm64 only - Fast)
         run: flutter build apk --release --target-platform android-arm64
