@@ -1,0 +1,28 @@
+name: john_browser
+description: John Browser with Cosmic Liquid Glass UI, VidMate sniffer, gestures, and Bluetooth auto-pause.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_inappwebview: ^6.1.5
+  flutter_tts: ^4.2.0
+  http: ^1.2.2
+  path_provider: ^2.1.4
+  permission_handler: ^11.3.1
+  volume_controller: ^2.0.8
+  screen_brightness: ^1.0.1
+  audio_session: ^0.1.21
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
